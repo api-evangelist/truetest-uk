@@ -1,4 +1,4 @@
-# WebAISEO - AI-search readiness check
+# WebAISEO by TrueTest
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-WebAISEO - AI-search readiness check is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://truetest.uk/
+WebAISEO is the AI-search readiness check from TrueTest, a UK site (truetest.uk) that also runs the EA Trade Tester for trading bots. WebAISEO checks whether AI search engines and assistants such as ChatGPT, Perplexity, Claude and Gemini can find, read and trust a web page. It looks at AI crawler access in robots.txt, structured data, readable content, discoverability and trust signals, then gives a 0-100 readiness score and a list of fixes in priority order. The basic check is free and needs no sign-up. Paid Starter and full audits, plus an agency pack, add more areas and a Fix Kit. The check is also published as a remote MCP server (uk.truetest/ai-search) in the official MCP registry.
+
+**Areas:** Company · AI Search · SEO · Generative Engine Optimization · Website Audit · Structured Data · MCP · Model Context Protocol
+
+## WebAISEO by TrueTest on APIs.io
+
+Everything profiled for WebAISEO by TrueTest is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/truetest-uk/](https://apis.io/providers/truetest-uk/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [WebAISEO AI Search Readiness MCP Server](https://apis.io/apis/truetest-uk/webaiseo-ai-search-readiness-mcp-server/) — Remote MCP server (streamable HTTP, registry name uk.truetest/ai-search) exposing the free check_ai_readiness tool, which reads one public web page and…
+- [EA Trade Tester MCP Server](https://apis.io/apis/truetest-uk/ea-trade-tester-mcp-server/) — TrueTest's second remote MCP server (registry name uk.truetest/ea-tester) for testing trading EAs, bots and trading records, with tools test_strategy_code,…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [check_ai_readinessArguments](https://apis.io/schemas/truetest-uk/truetest-uk-check-ai-readiness-input/)
+- [check_trading_recordArguments](https://apis.io/schemas/truetest-uk/truetest-uk-check-trading-record-input/)
+- [get_lab_statusArguments](https://apis.io/schemas/truetest-uk/truetest-uk-get-lab-status-input/)
+- [get_record_checkArguments](https://apis.io/schemas/truetest-uk/truetest-uk-get-record-check-input/)
+- [test_strategy_codeArguments](https://apis.io/schemas/truetest-uk/truetest-uk-test-strategy-code-input/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [WebAISEO by TrueTest Authentication](https://apis.io/security/truetest-uk/truetest-uk-authentication/)
+- [WebAISEO by TrueTest Domain Security](https://apis.io/security/truetest-uk/truetest-uk-domain-security/)
+- [WebAISEO by TrueTest Vulnerability Disclosure](https://apis.io/security/truetest-uk/truetest-uk-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [WebAISEO by TrueTest Plans Pricing](https://apis.io/plans/truetest-uk/truetest-uk-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [WebAISEO by TrueTest Rate Limits](https://apis.io/rate-limits/truetest-uk/truetest-uk-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://truetest.uk/ai-search)
+- [Documentation](https://truetest.uk/ai-search/guides)
+- [Pricing](https://truetest.uk/ai-search#pricing)
+- [Security](https://truetest.uk/security)
+- [Terms of service](https://truetest.uk/ai-search/terms)
+- [Privacy policy](https://truetest.uk/privacy)
+
+## API Evangelist rating
+
+**Kin Score 31.4** — thin · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 14.3 |
+| Contract governance | 0.0 |
+| Operational transparency | 31.4 |
+| Developer ergonomics | 20.9 |
+| Access clarity | 48.5 |
+
+**Agent readiness 14.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | open |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 26.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/truetest-uk/](https://apis.io/providers/truetest-uk/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for WebAISEO by TrueTest: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/truetest-uk/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
